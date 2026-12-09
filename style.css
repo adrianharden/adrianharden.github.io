@@ -1,4 +1,79 @@
-iframe{
-    width:600px;
-    height:400px;
+body {
+    font-family: arial, sans-serif;
+    
+}
+
+header {
+    background-color: #174d2b;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+header h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+nav {
+    background-color: #28643b;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #c9e6a8;
+}
+
+main {
+    width:85%;
+    margin: 25px auto;
+}
+
+section {
+    background-color:white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+h2 {
+    color: #174d2b
+}
+
+li {
+    margin: 10px;
+}
+
+footer {
+    background-color: #174d2b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+.cards{
+    display: flex;
+    gap: 20px;
+}
+.card{
+    background-color: #e3efdc;
+    padding: 15px;
+    border-radius: 10px;
+    flex: 1;
+}
+@media (max-width: 600px) {
+    nav {
+       flex-wrap:wrap;
+       gap:15px
+    }
+}
+.cards{
+    flex-direction: column;
 }
