@@ -1,5 +1,5 @@
 body {
-    font-family: arial, sans-serif;
+    font-family: sans-serif;
     
 }
 
@@ -21,12 +21,14 @@ nav {
     justify-content: center;
     gap: 30px;
     padding: 15px;
+    
 }
 
 nav a {
     color: white;
     text-decoration: none;
     font-weight: bold;
+
 }
 
 nav a:hover {
