@@ -60,11 +60,11 @@ footer {
     text-align: center;
     padding: 15px;
 }
-.cards{
+.cards {
     display: flex;
     gap: 20px;
 }
-.card{
+.card {
     background-color: #e3efdc;
     padding: 15px;
     border-radius: 10px;
@@ -83,4 +83,11 @@ footer {
 iframe {
     width: 840px;
     height: 620px;
+}
+
+.instructions {
+    background-color: #e3efdc;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
 }
