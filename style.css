@@ -1,5 +1,5 @@
 body {
-    font-family:sans-serif;
+    font-family: sans-serif;
     
 }
 
@@ -36,7 +36,7 @@ nav a:hover {
 }
 
 main {
-    width:85%;
+    width: 85%;
     margin: 25px auto;
 }
 
@@ -47,7 +47,7 @@ section {
     border-radius: 10px;
 }
 h2 {
-    color: #174d2b
+    color: #174d2b;
 }
 
 li {
@@ -72,10 +72,15 @@ footer {
 }
 @media (max-width: 600px) {
     nav {
-       flex-wrap:wrap;
-       gap:15px
+       flex-wrap: wrap;
+       gap: 15px;
     }
 }
 .cards{
     flex-direction: column;
+}
+
+iframe {
+    width: 840px;
+    height: 620px;
 }
